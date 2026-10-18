@@ -1,0 +1,45 @@
+{
+  "experiment": "exp001_embedding_similarity",
+  "hypothesis": "H001",
+  "recorded_at_utc": "2026-10-18T09:24:07+00:00",
+  "params": {
+    "model": "all-MiniLM-L6-v2"
+  },
+  "results": {
+    "pairs": [
+      {
+        "a": "South Asia reached about 68% in 2025.",
+        "b": "South Asia reached about 67% in 2025.",
+        "cosine": 0.9776201248168945
+      },
+      {
+        "a": "The chart shows 7 lines.",
+        "b": "The chart shows 8 lines.",
+        "cosine": 0.8873807787895203
+      },
+      {
+        "a": "Internet use increased in every region.",
+        "b": "Internet use did not increase in every region.",
+        "cosine": 0.7890216112136841
+      },
+      {
+        "a": "Internet use increased in every region.",
+        "b": "Every region saw growth in internet use.",
+        "cosine": 0.8539760708808899
+      }
+    ]
+  },
+  "notes": "",
+  "environment": {
+    "python": "3.12.15",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "packages": {
+      "sentence-transformers": "6.1.0",
+      "transformers": "5.20.1",
+      "torch": "2.14.1",
+      "numpy": "2.5.4"
+    },
+    "git_commit": null,
+    "git_dirty": true
+  }
+}

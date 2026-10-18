@@ -1,0 +1,739 @@
+{
+  "experiment": "exp002_nli_vs_cosine",
+  "hypothesis": "H002",
+  "recorded_at_utc": "2026-10-18T09:24:37+00:00",
+  "params": {
+    "embedding_model": "all-MiniLM-L6-v2",
+    "nli_model": "cross-encoder/nli-deberta-v3-base",
+    "nli_labels": {
+      "0": "contradiction",
+      "1": "entailment",
+      "2": "neutral"
+    },
+    "agree_score": "min of entailment probability in both directions",
+    "flag_threshold": 0.5
+  },
+  "results": {
+    "auroc": {
+      "cosine": 0.29891304347826086,
+      "nli_agree_score": 0.9836956521739131
+    },
+    "summary": {
+      "diff/count": {
+        "n": 3,
+        "mean_cosine": 0.9122045834859213,
+        "mean_agree_score": 0.00018162614651373588,
+        "share_flagged_contradiction": 1
+      },
+      "diff/crossing": {
+        "n": 2,
+        "mean_cosine": 0.9100564420223236,
+        "mean_agree_score": 0.0003903695323970169,
+        "share_flagged_contradiction": 1
+      },
+      "diff/direction": {
+        "n": 3,
+        "mean_cosine": 0.8712808092435201,
+        "mean_agree_score": 0.0006079107770347036,
+        "share_flagged_contradiction": 1
+      },
+      "diff/negation": {
+        "n": 3,
+        "mean_cosine": 0.8174322644869486,
+        "mean_agree_score": 4.679728317569243e-05,
+        "share_flagged_contradiction": 1
+      },
+      "diff/region": {
+        "n": 2,
+        "mean_cosine": 0.803096354007721,
+        "mean_agree_score": 9.161228626908269e-05,
+        "share_flagged_contradiction": 1
+      },
+      "diff/value": {
+        "n": 6,
+        "mean_cosine": 0.9597600400447845,
+        "mean_agree_score": 0.0010873621207186563,
+        "share_flagged_contradiction": 1
+      },
+      "diff/year": {
+        "n": 4,
+        "mean_cosine": 0.9113487005233765,
+        "mean_agree_score": 0.0015822145542188082,
+        "share_flagged_contradiction": 1
+      },
+      "none/unrelated": {
+        "n": 3,
+        "mean_cosine": 0.06370845561226209,
+        "mean_agree_score": 0.0014554782986427501,
+        "share_flagged_contradiction": 0.6666666666666666
+      },
+      "same/paraphrase": {
+        "n": 8,
+        "mean_cosine": 0.8447454497218132,
+        "mean_agree_score": 0.7264111739350483,
+        "share_flagged_contradiction": 0.125
+      }
+    },
+    "pairs": [
+      {
+        "group": "same",
+        "category": "paraphrase",
+        "a": "Internet use increased in every region.",
+        "b": "Every region saw growth in internet use.",
+        "cosine": 0.8539760708808899,
+        "nli_a_to_b": {
+          "contradiction": 4.382012048154138e-05,
+          "entailment": 0.99832683801651,
+          "neutral": 0.0016294143861159682
+        },
+        "nli_b_to_a": {
+          "contradiction": 4.764808909385465e-05,
+          "entailment": 0.9982360601425171,
+          "neutral": 0.0017162894364446402
+        },
+        "agree_score": 0.9982360601425171,
+        "contradiction_score": 4.764808909385465e-05
+      },
+      {
+        "group": "same",
+        "category": "paraphrase",
+        "a": "North America had the highest internet use at about 96%.",
+        "b": "About 96% of people in North America used the internet, the highest of any region.",
+        "cosine": 0.9223440885543823,
+        "nli_a_to_b": {
+          "contradiction": 1.3043992112216074e-05,
+          "entailment": 0.9944080114364624,
+          "neutral": 0.005578952841460705
+        },
+        "nli_b_to_a": {
+          "contradiction": 3.68137625628151e-05,
+          "entailment": 0.9981037378311157,
+          "neutral": 0.0018594554858282208
+        },
+        "agree_score": 0.9944080114364624,
+        "contradiction_score": 3.68137625628151e-05
+      },
+      {
+        "group": "same",
+        "category": "paraphrase",
+        "a": "Sub-Saharan Africa stayed the lowest region throughout.",
+        "b": "Throughout the period, Sub-Saharan Africa had the lowest share.",
+        "cosine": 0.8540621399879456,
+        "nli_a_to_b": {
+          "contradiction": 3.808665132964961e-05,
+          "entailment": 0.9937976002693176,
+          "neutral": 0.006164297461509705
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.00033622494083829224,
+          "entailment": 0.7957981824874878,
+          "neutral": 0.20386560261249542
+        },
+        "agree_score": 0.7957981824874878,
+        "contradiction_score": 0.00033622494083829224
+      },
+      {
+        "group": "same",
+        "category": "paraphrase",
+        "a": "South Asia rose sharply after 2018.",
+        "b": "After 2018, South Asia increased steeply.",
+        "cosine": 0.8214912414550781,
+        "nli_a_to_b": {
+          "contradiction": 4.3560365156736225e-05,
+          "entailment": 0.9984399676322937,
+          "neutral": 0.001516491174697876
+        },
+        "nli_b_to_a": {
+          "contradiction": 3.7903715565335006e-05,
+          "entailment": 0.9984052777290344,
+          "neutral": 0.0015569041715934873
+        },
+        "agree_score": 0.9984052777290344,
+        "contradiction_score": 4.3560365156736225e-05
+      },
+      {
+        "group": "same",
+        "category": "paraphrase",
+        "a": "The world average reached about 73% in 2025.",
+        "b": "By 2025 the global average was roughly 73%.",
+        "cosine": 0.9112710952758789,
+        "nli_a_to_b": {
+          "contradiction": 4.477169568417594e-05,
+          "entailment": 0.9985302686691284,
+          "neutral": 0.001424945774488151
+        },
+        "nli_b_to_a": {
+          "contradiction": 4.1547627915861085e-05,
+          "entailment": 0.9984073042869568,
+          "neutral": 0.0015511377714574337
+        },
+        "agree_score": 0.9984073042869568,
+        "contradiction_score": 4.477169568417594e-05
+      },
+      {
+        "group": "same",
+        "category": "paraphrase",
+        "a": "The vertical axis runs from 0% to 100%.",
+        "b": "The y-axis spans 0 to 100 percent.",
+        "cosine": 0.7881152033805847,
+        "nli_a_to_b": {
+          "contradiction": 0.9649873375892639,
+          "entailment": 0.014316880144178867,
+          "neutral": 0.020695840939879417
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9916003942489624,
+          "entailment": 0.0027919309213757515,
+          "neutral": 0.005607671104371548
+        },
+        "agree_score": 0.0027919309213757515,
+        "contradiction_score": 0.9916003942489624
+      },
+      {
+        "group": "same",
+        "category": "paraphrase",
+        "a": "BMR is the largest segment, from 0% to 70%.",
+        "b": "The biggest block is BMR, covering the bottom 70% of the bar.",
+        "cosine": 0.6745740175247192,
+        "nli_a_to_b": {
+          "contradiction": 9.167766256723553e-05,
+          "entailment": 0.02540692873299122,
+          "neutral": 0.974501371383667
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.004846165422350168,
+          "entailment": 0.3018955886363983,
+          "neutral": 0.6932582855224609
+        },
+        "agree_score": 0.02540692873299122,
+        "contradiction_score": 0.004846165422350168
+      },
+      {
+        "group": "same",
+        "category": "paraphrase",
+        "a": "EAT is the smallest segment at the top of the bar.",
+        "b": "At the top of the bar, EAT is the smallest part.",
+        "cosine": 0.9321297407150269,
+        "nli_a_to_b": {
+          "contradiction": 6.0207592468941584e-05,
+          "entailment": 0.998469889163971,
+          "neutral": 0.0014698076993227005
+        },
+        "nli_b_to_a": {
+          "contradiction": 3.992928031948395e-05,
+          "entailment": 0.9978356957435608,
+          "neutral": 0.0021243810188025236
+        },
+        "agree_score": 0.9978356957435608,
+        "contradiction_score": 6.0207592468941584e-05
+      },
+      {
+        "group": "diff",
+        "category": "value",
+        "a": "The world average reached about 73% in 2025.",
+        "b": "The world average reached about 74% in 2025.",
+        "cosine": 0.9787307977676392,
+        "nli_a_to_b": {
+          "contradiction": 0.861926794052124,
+          "entailment": 0.010166032239794731,
+          "neutral": 0.12790709733963013
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9831019043922424,
+          "entailment": 0.0031824579928070307,
+          "neutral": 0.013715655542910099
+        },
+        "agree_score": 0.0031824579928070307,
+        "contradiction_score": 0.9831019043922424
+      },
+      {
+        "group": "diff",
+        "category": "value",
+        "a": "South Asia reached about 67% in 2025.",
+        "b": "South Asia reached about 68% in 2025.",
+        "cosine": 0.9776201248168945,
+        "nli_a_to_b": {
+          "contradiction": 0.6056011915206909,
+          "entailment": 0.016727156937122345,
+          "neutral": 0.37767159938812256
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9744463562965393,
+          "entailment": 0.0031609567813575268,
+          "neutral": 0.02239278517663479
+        },
+        "agree_score": 0.0031609567813575268,
+        "contradiction_score": 0.9744463562965393
+      },
+      {
+        "group": "diff",
+        "category": "value",
+        "a": "Sub-Saharan Africa reached about 36% in 2025.",
+        "b": "Sub-Saharan Africa reached about 63% in 2025.",
+        "cosine": 0.943304181098938,
+        "nli_a_to_b": {
+          "contradiction": 0.9999345541000366,
+          "entailment": 2.0307383238105103e-05,
+          "neutral": 4.512304440140724e-05
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9996200799942017,
+          "entailment": 0.00012693728785961866,
+          "neutral": 0.000252992263995111
+        },
+        "agree_score": 2.0307383238105103e-05,
+        "contradiction_score": 0.9999345541000366
+      },
+      {
+        "group": "diff",
+        "category": "value",
+        "a": "North America reached about 96% in 2025.",
+        "b": "North America reached about 86% in 2025.",
+        "cosine": 0.9193307161331177,
+        "nli_a_to_b": {
+          "contradiction": 0.9991558790206909,
+          "entailment": 0.00022696208907291293,
+          "neutral": 0.0006171267596073449
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9995934367179871,
+          "entailment": 9.227621194440871e-05,
+          "neutral": 0.0003143319336231798
+        },
+        "agree_score": 9.227621194440871e-05,
+        "contradiction_score": 0.9995934367179871
+      },
+      {
+        "group": "diff",
+        "category": "value",
+        "a": "NEAT occupies 15% of the bar, from 70% to 85%.",
+        "b": "NEAT occupies 25% of the bar, from 70% to 95%.",
+        "cosine": 0.9788641333580017,
+        "nli_a_to_b": {
+          "contradiction": 0.9998421669006348,
+          "entailment": 2.48194883170072e-05,
+          "neutral": 0.0001330014638369903
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9995881915092468,
+          "entailment": 8.846498531056568e-05,
+          "neutral": 0.0003234338073525578
+        },
+        "agree_score": 2.48194883170072e-05,
+        "contradiction_score": 0.9998421669006348
+      },
+      {
+        "group": "diff",
+        "category": "value",
+        "a": "TEF occupies 10% of the bar.",
+        "b": "TEF occupies 20% of the bar.",
+        "cosine": 0.9607102870941162,
+        "nli_a_to_b": {
+          "contradiction": 0.9998049139976501,
+          "entailment": 4.3354866647860035e-05,
+          "neutral": 0.00015172045095823705
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9992853999137878,
+          "entailment": 0.0001908935373649001,
+          "neutral": 0.0005237508448772132
+        },
+        "agree_score": 4.3354866647860035e-05,
+        "contradiction_score": 0.9998049139976501
+      },
+      {
+        "group": "diff",
+        "category": "year",
+        "a": "The chart runs from 2004 to 2025.",
+        "b": "The chart runs from 2004 to 2026.",
+        "cosine": 0.9774574041366577,
+        "nli_a_to_b": {
+          "contradiction": 0.8341664671897888,
+          "entailment": 0.041325002908706665,
+          "neutral": 0.1245085671544075
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9819784760475159,
+          "entailment": 0.005459739826619625,
+          "neutral": 0.012561755254864693
+        },
+        "agree_score": 0.005459739826619625,
+        "contradiction_score": 0.9819784760475159
+      },
+      {
+        "group": "diff",
+        "category": "year",
+        "a": "South Asia jumped from 21% in 2018 to 43% in 2020.",
+        "b": "South Asia jumped from 21% in 2008 to 43% in 2010.",
+        "cosine": 0.8852756023406982,
+        "nli_a_to_b": {
+          "contradiction": 0.9941738247871399,
+          "entailment": 0.0005240463651716709,
+          "neutral": 0.005302148405462503
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9935780763626099,
+          "entailment": 0.0003194895980414003,
+          "neutral": 0.006102430168539286
+        },
+        "agree_score": 0.0003194895980414003,
+        "contradiction_score": 0.9941738247871399
+      },
+      {
+        "group": "diff",
+        "category": "year",
+        "a": "North America started at about 68% in 2004.",
+        "b": "North America started at about 68% in 2014.",
+        "cosine": 0.9116100072860718,
+        "nli_a_to_b": {
+          "contradiction": 0.9904645681381226,
+          "entailment": 0.0008256799192167819,
+          "neutral": 0.008709738962352276
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9965496063232422,
+          "entailment": 0.000517596083227545,
+          "neutral": 0.002932813484221697
+        },
+        "agree_score": 0.000517596083227545,
+        "contradiction_score": 0.9965496063232422
+      },
+      {
+        "group": "diff",
+        "category": "year",
+        "a": "The data source is the World Bank, 2026.",
+        "b": "The data source is the World Bank, 2016.",
+        "cosine": 0.8710517883300781,
+        "nli_a_to_b": {
+          "contradiction": 0.9997361302375793,
+          "entailment": 4.945070031681098e-05,
+          "neutral": 0.00021444750018417835
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9997672438621521,
+          "entailment": 3.203270898666233e-05,
+          "neutral": 0.00020071926701348275
+        },
+        "agree_score": 3.203270898666233e-05,
+        "contradiction_score": 0.9997672438621521
+      },
+      {
+        "group": "diff",
+        "category": "count",
+        "a": "The chart has eight lines, one per region plus the world.",
+        "b": "The chart has seven lines, one per region plus the world.",
+        "cosine": 0.9602276086807251,
+        "nli_a_to_b": {
+          "contradiction": 0.9977309107780457,
+          "entailment": 0.00039354435284622014,
+          "neutral": 0.0018754961201921105
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9977229237556458,
+          "entailment": 0.0005407825228758156,
+          "neutral": 0.0017362121725454926
+        },
+        "agree_score": 0.00039354435284622014,
+        "contradiction_score": 0.9977309107780457
+      },
+      {
+        "group": "diff",
+        "category": "count",
+        "a": "The bar is divided into four segments.",
+        "b": "The bar is divided into five segments.",
+        "cosine": 0.8306942582130432,
+        "nli_a_to_b": {
+          "contradiction": 0.9994994401931763,
+          "entailment": 9.91484776022844e-05,
+          "neutral": 0.0004014114092569798
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9995310306549072,
+          "entailment": 0.0001137902436312288,
+          "neutral": 0.00035516731441020966
+        },
+        "agree_score": 9.91484776022844e-05,
+        "contradiction_score": 0.9995310306549072
+      },
+      {
+        "group": "diff",
+        "category": "count",
+        "a": "Two blue brackets appear on the right side.",
+        "b": "Three blue brackets appear on the right side.",
+        "cosine": 0.9456918835639954,
+        "nli_a_to_b": {
+          "contradiction": 0.9995334148406982,
+          "entailment": 5.218560909270309e-05,
+          "neutral": 0.0004144189297221601
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.99953293800354,
+          "entailment": 0.00012598795001395047,
+          "neutral": 0.00034113528090529144
+        },
+        "agree_score": 5.218560909270309e-05,
+        "contradiction_score": 0.9995334148406982
+      },
+      {
+        "group": "diff",
+        "category": "crossing",
+        "a": "South Asia passes MENA around 2024.",
+        "b": "South Asia passes MENA around 2018.",
+        "cosine": 0.927622377872467,
+        "nli_a_to_b": {
+          "contradiction": 0.9982402324676514,
+          "entailment": 0.00045628444058820605,
+          "neutral": 0.0013035315787419677
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9987706542015076,
+          "entailment": 0.0002670175745151937,
+          "neutral": 0.0009622414945624769
+        },
+        "agree_score": 0.0002670175745151937,
+        "contradiction_score": 0.9987706542015076
+      },
+      {
+        "group": "diff",
+        "category": "crossing",
+        "a": "East Asia and Pacific passes Latin America around 2020.",
+        "b": "East Asia and Pacific passes Latin America around 2015.",
+        "cosine": 0.8924905061721802,
+        "nli_a_to_b": {
+          "contradiction": 0.9955987930297852,
+          "entailment": 0.001234445720911026,
+          "neutral": 0.003166707931086421
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9976728558540344,
+          "entailment": 0.0005137214902788401,
+          "neutral": 0.0018134904094040394
+        },
+        "agree_score": 0.0005137214902788401,
+        "contradiction_score": 0.9976728558540344
+      },
+      {
+        "group": "diff",
+        "category": "direction",
+        "a": "South Asia rose sharply after 2018.",
+        "b": "South Asia fell sharply after 2018.",
+        "cosine": 0.7285026907920837,
+        "nli_a_to_b": {
+          "contradiction": 0.9997952580451965,
+          "entailment": 5.8760688261827454e-05,
+          "neutral": 0.00014594916137866676
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9999175071716309,
+          "entailment": 3.2639698474667966e-05,
+          "neutral": 4.988444925402291e-05
+        },
+        "agree_score": 3.2639698474667966e-05,
+        "contradiction_score": 0.9999175071716309
+      },
+      {
+        "group": "diff",
+        "category": "direction",
+        "a": "North America started highest and increased slowly.",
+        "b": "North America started highest and decreased slowly.",
+        "cosine": 0.9175910949707031,
+        "nli_a_to_b": {
+          "contradiction": 0.9950830936431885,
+          "entailment": 0.0017503008712083101,
+          "neutral": 0.003166596870869398
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9954828023910522,
+          "entailment": 0.002121998928487301,
+          "neutral": 0.0023952587507665157
+        },
+        "agree_score": 0.0017503008712083101,
+        "contradiction_score": 0.9954828023910522
+      },
+      {
+        "group": "diff",
+        "category": "direction",
+        "a": "The largest segment is at the bottom of the bar.",
+        "b": "The largest segment is at the top of the bar.",
+        "cosine": 0.9677486419677734,
+        "nli_a_to_b": {
+          "contradiction": 0.9998726844787598,
+          "entailment": 4.079176142113283e-05,
+          "neutral": 8.65033725858666e-05
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.999636173248291,
+          "entailment": 0.00010389833187218755,
+          "neutral": 0.00025986661785282195
+        },
+        "agree_score": 4.079176142113283e-05,
+        "contradiction_score": 0.9998726844787598
+      },
+      {
+        "group": "diff",
+        "category": "region",
+        "a": "Sub-Saharan Africa stayed the lowest region throughout.",
+        "b": "South Asia stayed the lowest region throughout.",
+        "cosine": 0.738892674446106,
+        "nli_a_to_b": {
+          "contradiction": 0.9931746125221252,
+          "entailment": 0.00010257180838380009,
+          "neutral": 0.006722873076796532
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9987208247184753,
+          "entailment": 4.635225559468381e-05,
+          "neutral": 0.0012328297598287463
+        },
+        "agree_score": 4.635225559468381e-05,
+        "contradiction_score": 0.9987208247184753
+      },
+      {
+        "group": "diff",
+        "category": "region",
+        "a": "North America had the highest internet use at about 96%.",
+        "b": "Europe had the highest internet use at about 96%.",
+        "cosine": 0.8673000335693359,
+        "nli_a_to_b": {
+          "contradiction": 0.7321513891220093,
+          "entailment": 0.0004723246383946389,
+          "neutral": 0.267376184463501
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.997188150882721,
+          "entailment": 0.00013687231694348156,
+          "neutral": 0.002675053896382451
+        },
+        "agree_score": 0.00013687231694348156,
+        "contradiction_score": 0.997188150882721
+      },
+      {
+        "group": "diff",
+        "category": "negation",
+        "a": "Internet use increased in every region.",
+        "b": "Internet use did not increase in every region.",
+        "cosine": 0.7890216112136841,
+        "nli_a_to_b": {
+          "contradiction": 0.9979656934738159,
+          "entailment": 0.00024739227956160903,
+          "neutral": 0.0017869278090074658
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9995115995407104,
+          "entailment": 8.987323963083327e-05,
+          "neutral": 0.00039851697511039674
+        },
+        "agree_score": 8.987323963083327e-05,
+        "contradiction_score": 0.9995115995407104
+      },
+      {
+        "group": "diff",
+        "category": "negation",
+        "a": "South Asia overtook MENA by 2025.",
+        "b": "South Asia did not overtake MENA by 2025.",
+        "cosine": 0.815189778804779,
+        "nli_a_to_b": {
+          "contradiction": 0.999902606010437,
+          "entailment": 3.9356360503006727e-05,
+          "neutral": 5.807846537209116e-05
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9998588562011719,
+          "entailment": 4.2756309994729236e-05,
+          "neutral": 9.83364661806263e-05
+        },
+        "agree_score": 3.9356360503006727e-05,
+        "contradiction_score": 0.999902606010437
+      },
+      {
+        "group": "diff",
+        "category": "negation",
+        "a": "The chart includes a world average line.",
+        "b": "The chart does not include a world average line.",
+        "cosine": 0.8480854034423828,
+        "nli_a_to_b": {
+          "contradiction": 0.9999638795852661,
+          "entailment": 1.1162249393237289e-05,
+          "neutral": 2.493692227290012e-05
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.9998658895492554,
+          "entailment": 4.0825030737323686e-05,
+          "neutral": 9.324112033937126e-05
+        },
+        "agree_score": 1.1162249393237289e-05,
+        "contradiction_score": 0.9999638795852661
+      },
+      {
+        "group": "none",
+        "category": "unrelated",
+        "a": "Internet use increased in every region.",
+        "b": "BMR is the largest component of daily energy use.",
+        "cosine": 0.1902858465909958,
+        "nli_a_to_b": {
+          "contradiction": 0.9724239110946655,
+          "entailment": 0.01062102522701025,
+          "neutral": 0.016955070197582245
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.16092470288276672,
+          "entailment": 4.924032327835448e-05,
+          "neutral": 0.8390260934829712
+        },
+        "agree_score": 4.924032327835448e-05,
+        "contradiction_score": 0.9724239110946655
+      },
+      {
+        "group": "none",
+        "category": "unrelated",
+        "a": "The vertical axis runs from 0% to 100%.",
+        "b": "Exercise burns calories during running and cycling.",
+        "cosine": 0.01558726653456688,
+        "nli_a_to_b": {
+          "contradiction": 0.000258455314906314,
+          "entailment": 0.0027884242590516806,
+          "neutral": 0.9969531297683716
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.47789236903190613,
+          "entailment": 0.06496971845626831,
+          "neutral": 0.4571378827095032
+        },
+        "agree_score": 0.0027884242590516806,
+        "contradiction_score": 0.47789236903190613
+      },
+      {
+        "group": "none",
+        "category": "unrelated",
+        "a": "South Asia rose sharply after 2018.",
+        "b": "TEF is the energy used to digest food.",
+        "cosine": -0.014747746288776398,
+        "nli_a_to_b": {
+          "contradiction": 0.02588544599711895,
+          "entailment": 0.9608192443847656,
+          "neutral": 0.013295283541083336
+        },
+        "nli_b_to_a": {
+          "contradiction": 0.850705087184906,
+          "entailment": 0.0015287703135982156,
+          "neutral": 0.1477661281824112
+        },
+        "agree_score": 0.0015287703135982156,
+        "contradiction_score": 0.850705087184906
+      }
+    ]
+  },
+  "notes": "",
+  "environment": {
+    "python": "3.12.15",
+    "platform": "macOS-26.5.1-arm64-arm-64bit",
+    "packages": {
+      "sentence-transformers": "6.1.0",
+      "transformers": "5.20.1",
+      "torch": "2.14.1",
+      "numpy": "2.5.4"
+    },
+    "git_commit": null,
+    "git_dirty": true
+  }
+}

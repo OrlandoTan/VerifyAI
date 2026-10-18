@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verifyai"
+version = "0.0.1"
+description = "Multi-model verification assistant for blind and low-vision users doing visual tasks."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+# Everything the playground notebooks need.
+lab = ["sentence-transformers>=3.0", "sentencepiece", "ipykernel"]
+# Tooling for contributors.
+dev = ["pytest", "ruff", "nbstripout"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
