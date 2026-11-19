@@ -19,3 +19,6 @@ venv/
 .env.*
 data/cache/
 .cache/
+
+# Local reports
+*.pdf

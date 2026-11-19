@@ -35,3 +35,4 @@ Where ideas are tested before they are built. Nothing here is product code.
 | --- | --- | --- |
 | H001 Embeddings miss factual changes | exp001, exp002 | Supported on 33 template pairs |
 | H002 NLI catches what cosine misses | exp002 | Partly refuted: caught numbers too, but false alarms |
+| H003 Chart errors and which checks catch them | exp003 | Draft, falsifiers not written |
