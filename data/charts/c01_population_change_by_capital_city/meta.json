@@ -1,0 +1,45 @@
+{
+  "chart_id": "c01_population_change_by_capital_city",
+  "title": "Components of population change by capital city",
+  "image": {
+    "file": "chart.png"
+  },
+  "orientation": "vertical",
+  "stacked": true,
+  "category_axis": {
+    "label": "Capital city"
+  },
+  "value_axes": {
+    "primary": {
+      "label": null,
+      "unit": null,
+      "min": -50000,
+      "max": 125000
+    }
+  },
+  "series": [
+    {
+      "name": "Natural increase",
+      "mark": "bar",
+      "axis": "primary",
+      "labelled": "none"
+    },
+    {
+      "name": "Internal migration",
+      "mark": "bar",
+      "axis": "primary",
+      "labelled": "none"
+    },
+    {
+      "name": "Overseas migration",
+      "mark": "bar",
+      "axis": "primary",
+      "labelled": "none"
+    }
+  ],
+  "notes": [
+    "No data labels and no unit printed on the chart.",
+    "Positive segments stack upward from zero and negative segments downward; six internal migration values are negative.",
+    "Segments for the smaller cities are thin."
+  ]
+}

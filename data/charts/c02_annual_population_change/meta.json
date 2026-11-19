@@ -1,0 +1,45 @@
+{
+  "chart_id": "c02_annual_population_change",
+  "title": "Components of annual population change(a)",
+  "image": {
+    "file": "chart.png"
+  },
+  "orientation": "vertical",
+  "category_axis": {
+    "label": null
+  },
+  "value_axes": {
+    "primary": {
+      "label": null,
+      "unit": null,
+      "min": -100000,
+      "max": 600000
+    }
+  },
+  "series": [
+    {
+      "name": "Total growth",
+      "mark": "line",
+      "axis": "primary",
+      "labelled": "none"
+    },
+    {
+      "name": "Natural increase",
+      "mark": "line",
+      "axis": "primary",
+      "labelled": "none"
+    },
+    {
+      "name": "Net overseas migration",
+      "mark": "line",
+      "axis": "primary",
+      "labelled": "none"
+    }
+  ],
+  "notes": [
+    "Data are quarterly (81 points) but only each June is labelled on the x axis (Jun-02 to Jun-22).",
+    "The lower axis bound is not labelled; -100000 is estimated from the pixel position of the 0 and 600,000 gridlines.",
+    "Net overseas migration goes below zero from Dec-20 to Sep-21.",
+    "No data labels and no unit printed on the chart."
+  ]
+}

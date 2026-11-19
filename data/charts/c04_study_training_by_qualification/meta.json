@@ -1,0 +1,37 @@
+{
+  "chart_id": "c04_study_training_by_qualification",
+  "title": "People aged 15-74 years, participation in study and work-related training, by level of highest non-school qualification",
+  "image": {
+    "file": "chart.png"
+  },
+  "orientation": "horizontal",
+  "category_axis": {
+    "label": "Non-school qualification"
+  },
+  "value_axes": {
+    "primary": {
+      "label": "%",
+      "unit": "%",
+      "min": 0,
+      "max": 40
+    }
+  },
+  "series": [
+    {
+      "name": "Formal study",
+      "mark": "bar",
+      "axis": "primary",
+      "labelled": "none"
+    },
+    {
+      "name": "Work-related training",
+      "mark": "bar",
+      "axis": "primary",
+      "labelled": "none"
+    }
+  ],
+  "notes": [
+    "No data labels; values are read from gridlines every 5 units.",
+    "Formal study is the lighter blue bar, Work-related training the darker blue bar, in each pair."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "chart_id": "c03_water_use_by_industry",
+  "title": "Self-extracted water use by selected industries(a), Australia, 2023-24",
+  "image": {
+    "file": "chart.png"
+  },
+  "orientation": "vertical",
+  "category_axis": {
+    "label": "Industry"
+  },
+  "value_axes": {
+    "primary": {
+      "label": "Volume (GL)",
+      "unit": "GL",
+      "min": 0,
+      "max": 15000
+    }
+  },
+  "series": [
+    {
+      "name": "Total self-extracted water use (GL)",
+      "mark": "bar",
+      "axis": "primary",
+      "labelled": "all"
+    }
+  ],
+  "notes": [
+    "The Other industries bar (131) is almost invisible at this scale."
+  ]
+}

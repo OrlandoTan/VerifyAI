@@ -1,0 +1,52 @@
+{
+  "chart_id": "c05_monthly_weather",
+  "title": "Monthly weather data",
+  "image": {
+    "file": "chart.png"
+  },
+  "orientation": "vertical",
+  "category_axis": {
+    "label": "Month"
+  },
+  "value_axes": {
+    "primary": {
+      "label": null,
+      "unit": "mm",
+      "min": 0,
+      "max": 200
+    },
+    "secondary": {
+      "label": null,
+      "unit": "°C",
+      "min": 0,
+      "max": 30
+    }
+  },
+  "series": [
+    {
+      "name": "Rainfall (mm)",
+      "mark": "bar",
+      "axis": "primary",
+      "labelled": "all"
+    },
+    {
+      "name": "Average Temperature (°C)",
+      "mark": "line",
+      "axis": "secondary",
+      "labelled": [
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov"
+      ]
+    }
+  ],
+  "notes": [
+    "Temperature labels overlap rainfall labels in May, Jun, Jul, Aug."
+  ]
+}

@@ -1,0 +1,12 @@
+"Components of population change by capital city"
+"Capital city","Natural increase","Internal migration","Overseas migration"
+"Sydney","30,109","-33,282","78,403"
+"Melbourne","32,416","-8,554","81,168"
+"Brisbane","13,212","11,077","33,934"
+"Adelaide","3,248","-2,425","17,824"
+"Perth","12,588","8,211","37,289"
+"Hobart","587","-1,878","1,833"
+"Darwin","1,302","-1,430","2,847"
+"Canberra","2,882","-1,501","4,819"
+
+" Source: Australian Bureau of Statistics, Regional population 2024-25 financial year"
