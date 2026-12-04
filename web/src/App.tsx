@@ -1,3 +1,5 @@
+import { Button } from './components/Button';
+
 function App() {
   return (
     <>
@@ -14,9 +16,15 @@ function App() {
         </div>
       </header>
 
-      <main id="main-content" tabIndex={-1} className="mx-auto max-w-3xl px-5 py-10 focus:outline-none">
+      <main id="main-content" className="mx-auto max-w-3xl px-5 py-10">
         <h1 className="text-3xl font-bold">Check AI descriptions of charts</h1>
         <p className="mt-4 text-muted">Frontend setup in progress.</p>
+        <div className="mt-8 flex flex-wrap gap-4">
+          <Button onClick={() => console.log('Primary clicked')}>Analyse image</Button>
+          <Button variant="secondary" onClick={() => console.log('Secondary clicked')}>
+            Read full model responses
+          </Button>
+        </div>
       </main>
 
       <footer className="bg-navy text-white">
