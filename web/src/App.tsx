@@ -1,6 +1,18 @@
+import { useState } from 'react';
 import { Button } from './components/Button';
+import { PageHeading } from './components/PageHeading';
+
+type Screen = 'upload' | 'results';
 
 function App() {
+  const [screen, setScreen] = useState<Screen>('upload');
+  const [hasNavigated, setHasNavigated] = useState(false);
+
+  function goTo(nextScreen: Screen) {
+    setHasNavigated(true);
+    setScreen(nextScreen);
+  }
+
   return (
     <>
       <a
@@ -17,14 +29,27 @@ function App() {
       </header>
 
       <main id="main-content" className="mx-auto max-w-3xl px-5 py-10">
-        <h1 className="text-3xl font-bold">Check AI descriptions of charts</h1>
-        <p className="mt-4 text-muted">Frontend setup in progress.</p>
-        <div className="mt-8 flex flex-wrap gap-4">
-          <Button onClick={() => console.log('Primary clicked')}>Analyse image</Button>
-          <Button variant="secondary" onClick={() => console.log('Secondary clicked')}>
-            Read full model responses
-          </Button>
-        </div>
+        {screen === 'upload' && (
+          <>
+            <PageHeading focusOnMount={hasNavigated}>Upload an image</PageHeading>
+            <p className="mt-4 text-muted">Temporary test screen.</p>
+            <div className="mt-8">
+              <Button onClick={() => goTo('results')}>Analyse image</Button>
+            </div>
+          </>
+        )}
+
+        {screen === 'results' && (
+          <>
+            <PageHeading focusOnMount={hasNavigated}>Verification results</PageHeading>
+            <p className="mt-4 text-muted">Temporary test screen.</p>
+            <div className="mt-8">
+              <Button variant="secondary" onClick={() => goTo('upload')}>
+                Analyse another image
+              </Button>
+            </div>
+          </>
+        )}
       </main>
 
       <footer className="bg-navy text-white">
