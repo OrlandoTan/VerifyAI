@@ -1,0 +1,58 @@
+@import "tailwindcss";
+@import "@fontsource/atkinson-hyperlegible/400.css";
+@import "@fontsource/atkinson-hyperlegible/700.css";
+
+/* Design tokens, taken from the Figma Make prototype.
+   Defining them in @theme creates Tailwind classes (bg-navy, text-muted, ...)
+   AND CSS variables (var(--color-navy)) at the same time. */
+@theme {
+  --font-sans: "Atkinson Hyperlegible", Arial, sans-serif;
+
+  --color-navy: #142d4e;       /* main text, header and footer */
+  --color-primary: #174ea6;    /* primary buttons and links */
+  --color-teal: #087f8c;       /* focus outline on light backgrounds */
+  --color-focus-dark: #ffd166; /* focus outline on navy backgrounds */
+  --color-soft-blue: #eaf2ff;  /* panels and highlights */
+  --color-page: #f7f9fc;       /* page background */
+  --color-muted: #49627e;      /* secondary text */
+  --color-border: #c8d5e5;     /* decorative borders only (low contrast) */
+}
+
+@layer base {
+  /* 112.5% = 18px by default, but it still scales if a low-vision user
+     has increased their browser's default font size. */
+  html {
+    font-size: 112.5%;
+  }
+
+  body {
+    min-width: 320px;
+    background: var(--color-page);
+    color: var(--color-navy);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+
+  /* A visible focus outline for keyboard users, on every focusable element. */
+  :focus-visible {
+    outline: 3px solid var(--color-teal);
+    outline-offset: 4px;
+  }
+
+  header :focus-visible,
+  footer :focus-visible {
+    outline-color: var(--color-focus-dark);
+  }
+}
+
+/* Respect the operating system's "reduce motion" setting. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
