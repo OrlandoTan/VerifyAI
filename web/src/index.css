@@ -16,6 +16,17 @@
   --color-page: #f7f9fc;       /* page background */
   --color-muted: #49627e;      /* secondary text */
   --color-border: #c8d5e5;     /* decorative borders only (low contrast) */
+  --color-input-border: #49627e; /* form controls: 3:1+ against white */
+
+  /* Status colours (from the prototype). Text colours pass WCAG AA on their
+     own background. Never rely on colour alone: always pair with words. */
+  --color-error: #8a2929;
+  --color-error-bg: #fff6f6;
+  --color-match: #225e5d;
+  --color-match-bg: #eef8f6;
+  --color-uncertain: #67551d;
+  --color-uncertain-bg: #fff9e7;
+  --color-notice-bg: #edf8f8;
 }
 
 @layer base {
